@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here.
 
+## [Unreleased]
+
+### CI
+
+- Deploy to the home server over Tailscale ([ef9a4d4](https://github.com/4DRIAN0RTIZ/tinktui/commit/ef9a4d491d67e67f27c0859472506e14738d144c))
+
 ## [0.1.0] - 2026-10-19
 
 ### Bug Fixes
